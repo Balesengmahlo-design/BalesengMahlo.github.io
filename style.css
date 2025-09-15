@@ -1,0 +1,29 @@
+.split.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+/*Apply flex ONLY to the sections except the last one*/
+.split.contact section:not(:last-child){
+    display: flex;
+    align-items: center;
+}
+
+.split.contact h3{
+    width: 120px;
+    margin: 0;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.split.contact p{
+    margin: 0;
+    flex: 1;
+}
+
+/* Leave Social (last section) as normal block layout*/
+.split.contact section:last-child{
+    display: block;
+}
